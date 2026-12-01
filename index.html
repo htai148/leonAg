@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FPT Study Hub — Ôn thi trắc nghiệm cá nhân</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-logo">F</div>
+        <div>
+          <div class="brand-name">FPT Study Hub</div>
+          <div class="brand-sub">Ôn thi FE • 100% Free</div>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <button class="nav-item active" data-view="dashboard">
+          <span class="nav-ic">🏠</span> Tổng quan
+        </button>
+        <button class="nav-item" data-view="mistakes">
+          <span class="nav-ic">📕</span> Sổ tay câu sai
+          <span class="nav-pill" id="navMistakeCount">0</span>
+        </button>
+        <button class="nav-item" data-view="starred">
+          <span class="nav-ic">⭐</span> Câu đã lưu
+          <span class="nav-pill" id="navStarCount">0</span>
+        </button>
+        <button class="nav-item" data-view="import">
+          <span class="nav-ic">➕</span> Thêm môn / Import
+        </button>
+      </nav>
+
+      <div class="sidebar-section">
+        <div class="section-label">MÔN HỌC CỦA BẠN</div>
+        <div id="sidebarSubjects" class="subject-nav-list"></div>
+      </div>
+
+      <div class="sidebar-footer">
+        <button id="themeToggle" class="btn-ghost full-width">🌙 Chế độ Tối</button>
+      </div>
+    </aside>
+
+    <!-- Main Area -->
+    <div class="main-wrap">
+      <header class="mobile-header">
+        <button id="menuBtn" class="btn-ghost">☰ Menu</button>
+        <span class="mobile-title">FPT Study Hub</span>
+        <button id="themeToggleMobile" class="btn-ghost">🌙</button>
+      </header>
+
+      <main class="main-content" id="mainView">
+        <!-- Rendered dynamically by app.js -->
+      </main>
+    </div>
+  </div>
+
+  <!-- Toast notification -->
+  <div id="toast" class="toast"></div>
+
+  <script src="data/swt301.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
